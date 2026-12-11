@@ -1,0 +1,149 @@
+{
+  "cpuRate": 4,
+  "networkThrottled": false,
+  "scenarios": {
+    "T1": {
+      "seq": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "sideSeqNorm": [
+        6,
+        7,
+        8,
+        "M",
+        "M",
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "firstLatencyMs": 17,
+      "gaps": [
+        167.8,
+        168.6,
+        164.3,
+        165.9,
+        167.4,
+        167.3,
+        166.1,
+        172.9,
+        159.4,
+        169.1,
+        169.6,
+        161.3,
+        167,
+        170.9,
+        162.1
+      ],
+      "gapStats": {
+        "min": 159.4,
+        "max": 172.9,
+        "avg": 166.64666666666665
+      },
+      "spanMs": 2500,
+      "pool": {
+        "peak": 6,
+        "sampledMax": 6,
+        "residentEnd": 6,
+        "keysEnd": [
+          "side:19",
+          "front:19",
+          "front:20",
+          "side:20",
+          "side:21",
+          "front:21"
+        ]
+      }
+    },
+    "T2a": {
+      "drawEventsAfterDoubleClick": 0,
+      "poolPeak": 2
+    },
+    "T2b": {
+      "anchorPoint": 7,
+      "revSeq": [
+        6
+      ],
+      "firstReverseMs": 228,
+      "revMaxGapMs": 0,
+      "poolPeak": 6
+    },
+    "T3": {
+      "stepLatency": {
+        "to9": 61,
+        "to10": 62
+      },
+      "ticks": 9,
+      "missingEvents": 4,
+      "missingTickCount": 4,
+      "poolPeak": 6,
+      "residentMaxSampled": 6
+    },
+    "T4": {
+      "firstLatencyMs": 7,
+      "maxGapMs": 177.3,
+      "poolPeak": 6,
+      "residentEnd": 6
+    }
+  },
+  "metrics": {
+    "t1FirstFrameMs": 17,
+    "t1Gap": {
+      "min": 159.4,
+      "max": 172.9,
+      "avg": 166.64666666666665
+    },
+    "t1SpanMs": 2500,
+    "t1Pool": {
+      "peak": 6,
+      "sampledMax": 6,
+      "residentEnd": 6,
+      "keysEnd": [
+        "side:19",
+        "front:19",
+        "front:20",
+        "side:20",
+        "side:21",
+        "front:21"
+      ]
+    },
+    "t2aPoolPeak": 2,
+    "t2bFirstReverseMs": 228,
+    "t2bPoolPeak": 6,
+    "t3StepLatency": {
+      "to9": 61,
+      "to10": 62
+    },
+    "t3PoolPeak": 6,
+    "t3Ticks": 9,
+    "t3MissingPaints": 4,
+    "t4": {
+      "firstLatencyMs": 7,
+      "maxGapMs": 177.3,
+      "poolPeak": 6,
+      "residentEnd": 6
+    }
+  }
+}

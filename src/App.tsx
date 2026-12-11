@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { resetClips, type FrameResult } from './video';
 import { Review, ReceiptView, type Receipt } from './review';
+import { SlowMotionReview } from './slowmo/SlowMotionReview';
 
 // 本轮给定的核对点（比赛帧，从 0 开始，24 帧/秒）。
 export const CHECKPOINTS = [8, 10, 12, 32, 46, 70];
@@ -46,8 +47,11 @@ export default function App() {
   }
 
   // 键盘：←/→ 前后换点，数字键 1..6 直达对应核对点。
+  // 焦点在终点证据慢放席内时，方向键交给慢放的逐帧核对，避免两套导航互相干扰。
   useEffect(() => {
     function onKey(event: KeyboardEvent) {
+      const target = event.target as HTMLElement | null;
+      if (target?.closest?.('#slowmo')) return;
       const i = CHECKPOINTS.indexOf(point);
       if (event.key === 'ArrowLeft' && i > 0) setPoint(CHECKPOINTS[i - 1]);
       else if (event.key === 'ArrowRight' && i < CHECKPOINTS.length - 1) setPoint(CHECKPOINTS[i + 1]);
@@ -88,8 +92,12 @@ export default function App() {
         <button type="button" onClick={newRound}>
           结束本轮，开始新一轮复核
         </button>
+        <a className="slow-anchor" href="#slowmo">
+          终点证据慢放 ↓
+        </a>
       </nav>
       <Review point={point} round={round} frameCache={frameCache} onSign={sign} />
+      <SlowMotionReview />
       <section aria-label="已签凭证">
         <h2>已签凭证（{receipts.length}）</h2>
         <button id="history" type="button" disabled={receipts.length === 0} onClick={() => setOpenReceiptId(receipts[0]?.id ?? null)}>

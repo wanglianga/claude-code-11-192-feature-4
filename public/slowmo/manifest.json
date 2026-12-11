@@ -1,0 +1,233 @@
+{
+  "id": "finish-evidence-slowmo",
+  "title": "冲线终点证据慢放（16 个比赛时点 6..21，画面底边七格条编码比赛帧）",
+  "fps": 24,
+  "cadencePerSecond": 6,
+  "stepMs": 166.66666666666666,
+  "canvas": {
+    "width": 320,
+    "height": 180
+  },
+  "points": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "cameras": {
+    "front": {
+      "label": "正面机位 front",
+      "dir": "front",
+      "available": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "missing": [],
+      "files": {
+        "6": {
+          "path": "./front/6.png",
+          "bytes": 132294,
+          "sha256": "1523f9bea8b49f16c0163dab254a4a473a43d53f0a6a8d04c3a47ef1cbe8fcf2"
+        },
+        "7": {
+          "path": "./front/7.png",
+          "bytes": 132192,
+          "sha256": "bdbd731a066cc85c00265f362bc33de49733b1ab2458aef466b6ef582fae439c"
+        },
+        "8": {
+          "path": "./front/8.png",
+          "bytes": 132263,
+          "sha256": "a05c6c0f68e1d8469d82a162dec12d00b8d3a877c590eaccbf1f0e4baa781524"
+        },
+        "9": {
+          "path": "./front/9.png",
+          "bytes": 132271,
+          "sha256": "b38253ac79e37a5967ab83e7ac2a7823a586f1e48b1f18e1fe068c60398c2d5d"
+        },
+        "10": {
+          "path": "./front/10.png",
+          "bytes": 132288,
+          "sha256": "334d09a6f9d5dc2660910fbb3b2c512a30ccb4de573a4c7fa11ed2de3e5a538e"
+        },
+        "11": {
+          "path": "./front/11.png",
+          "bytes": 132094,
+          "sha256": "f423b04856effcfaa245ff03f158cc364ac47790e4d4e019380959d1b136ab4b"
+        },
+        "12": {
+          "path": "./front/12.png",
+          "bytes": 132176,
+          "sha256": "0d914a8b7e9497c4d04ee8e2878121680f6e5b0b909236fd2161e55678088181"
+        },
+        "13": {
+          "path": "./front/13.png",
+          "bytes": 132222,
+          "sha256": "003eac77735974eab9a5f976b9295fa6c99e121faf0060e7fbdd82f8ad89fe60"
+        },
+        "14": {
+          "path": "./front/14.png",
+          "bytes": 132164,
+          "sha256": "9d9ecf853cbcbfa8e1243287d4d6e8ab98302c0b3daa7efda0765a48707eb684"
+        },
+        "15": {
+          "path": "./front/15.png",
+          "bytes": 132303,
+          "sha256": "bffbe14e5e8945e94e73de04e5753d96192410ed35ada57c20190790da6e256f"
+        },
+        "16": {
+          "path": "./front/16.png",
+          "bytes": 132264,
+          "sha256": "874838be5e1aba504bb7863707a66d3a01783eda620666bcb13dbe4f2857bbc3"
+        },
+        "17": {
+          "path": "./front/17.png",
+          "bytes": 132112,
+          "sha256": "1f7911fd8c1727ad09cfe02af0772476a0824e597c9cc4d1dca4bc065ccd65f2"
+        },
+        "18": {
+          "path": "./front/18.png",
+          "bytes": 132311,
+          "sha256": "4fe86f52b52e999387b105689d80e49685ccb29b225c13b3c4a7b21ddead6a86"
+        },
+        "19": {
+          "path": "./front/19.png",
+          "bytes": 132317,
+          "sha256": "dd90e5923b28416b03630514b0a5acc10b0b3cfce318d4cd12f405c8a8ee8399"
+        },
+        "20": {
+          "path": "./front/20.png",
+          "bytes": 132367,
+          "sha256": "7485e4a568356acabee79721bd24dfd8a9dfedd4057a31492c730deb2d7ef75e"
+        },
+        "21": {
+          "path": "./front/21.png",
+          "bytes": 132189,
+          "sha256": "65b6d78722ce669e1a5547d592e7c0c8ca026dcfb013dd396f22854c222f51dc"
+        }
+      }
+    },
+    "side": {
+      "label": "侧面机位 side",
+      "dir": "side",
+      "available": [
+        6,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "missing": [
+        9,
+        10
+      ],
+      "files": {
+        "6": {
+          "path": "./side/6.png",
+          "bytes": 132274,
+          "sha256": "5ddd01f23bd53b37b5e1e2258fe8de620d4017f5ef680dc33a20fdcb01ba8565"
+        },
+        "7": {
+          "path": "./side/7.png",
+          "bytes": 132178,
+          "sha256": "046946464ee82151e9b4b058f949fe70bbae8c8a234cb063ac76503b47270b15"
+        },
+        "8": {
+          "path": "./side/8.png",
+          "bytes": 132241,
+          "sha256": "e9b0b1d3c1d4a012f82480ea62359a51f3c6a8238198c968d1250f0b264ada68"
+        },
+        "11": {
+          "path": "./side/11.png",
+          "bytes": 132070,
+          "sha256": "a50d5db14d2aa2e06969c6289419a86b00fb2e4f8069c3e805f25ee5add3f225"
+        },
+        "12": {
+          "path": "./side/12.png",
+          "bytes": 132165,
+          "sha256": "7233f8f8960f1a44c643dcf6162535d0dc3ad7aad11bb37e4de0ec2fedd82a2f"
+        },
+        "13": {
+          "path": "./side/13.png",
+          "bytes": 132221,
+          "sha256": "c0cd94630a0148f6d8f38d8b2691ee33073795c73e89b2001ddd4807eb5b8108"
+        },
+        "14": {
+          "path": "./side/14.png",
+          "bytes": 132156,
+          "sha256": "39e761e81bfc186cc97f6d93a2bca372b768488b3cd7650ddf564407c6032933"
+        },
+        "15": {
+          "path": "./side/15.png",
+          "bytes": 132281,
+          "sha256": "902443490f4fc93867a76383dccb5d9503a05b5b0be56626ca5141883bd380e2"
+        },
+        "16": {
+          "path": "./side/16.png",
+          "bytes": 132242,
+          "sha256": "a3a29e1b766b5f48fc622f2f3c705ef3e7ebb3d4449184168fc5cec27390390b"
+        },
+        "17": {
+          "path": "./side/17.png",
+          "bytes": 132096,
+          "sha256": "60f623d35e13784d59c688014421828e0d9092450f9fc73f0968159e1f521bca"
+        },
+        "18": {
+          "path": "./side/18.png",
+          "bytes": 132293,
+          "sha256": "e52bfe98f74efb3d6dbfe944bccbd65f66f451155b5feed1edf7fec24f06a040"
+        },
+        "19": {
+          "path": "./side/19.png",
+          "bytes": 132306,
+          "sha256": "85a9cec923ac061ccfb3d5ae8455933e829e9093dde5c3fd93c32aed203ef6f8"
+        },
+        "20": {
+          "path": "./side/20.png",
+          "bytes": 132353,
+          "sha256": "d608edc61c3dec88a064f528b361426d81af1d83a15a206433c141ceee51eaf2"
+        },
+        "21": {
+          "path": "./side/21.png",
+          "bytes": 132176,
+          "sha256": "d4ba19a82750d79d39f12870bbe284ab436a7d255f19d7d216470f9b064a1544"
+        }
+      }
+    }
+  },
+  "note": "侧面比赛时点 9、10 原始连拍缺失（随题 strip/stills.json 的 side 序列不含 9/10，且无 side-9.png/side-10.png）；播放器必须在所属时刻显示空缺，不得以相邻帧冒充。"
+}

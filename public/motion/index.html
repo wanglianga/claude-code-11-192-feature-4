@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>冲线终点证据慢放（双机位 16 时点）</title>
+<style>
+  body{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;margin:1rem;color:#17253b;background:#f6f8fa}
+  h1{font-size:1.3rem;margin:.2rem 0 .6rem}
+  .bar{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:.5rem 0}
+  button{margin:0;padding:.4rem .8rem;font-size:1rem;cursor:pointer;border:1px solid #94a3b8;border-radius:5px;background:#fff}
+  button.primary{background:#0f766e;border-color:#0f766e;color:#fff;font-weight:700}
+  button:disabled{opacity:.5;cursor:not-allowed}
+  #label{display:block;margin:.6rem 0;padding:.5rem .8rem;background:#0f172a;color:#e2e8f0;border-radius:5px;font-weight:700;font-variant-numeric:tabular-nums}
+  .views{display:flex;gap:1rem;flex-wrap:wrap}
+  figure{margin:0;border:1px solid #cbd5e1;border-radius:7px;padding:.45rem;background:#fff}
+  figure[data-state=missing]{border-color:#dc2626;box-shadow:0 0 0 2px rgba(220,38,38,.15)}
+  canvas{display:block;width:320px;height:180px;border:1px solid #94a3b8;border-radius:2px;background:#22354b}
+  figcaption{font-size:.86rem;padding-top:.3rem}
+  .timeline{display:flex;flex-wrap:wrap;gap:.3rem;margin:.8rem 0}
+  .timeline button{min-width:2.6em;padding:.3rem .4rem;font-variant-numeric:tabular-nums;position:relative}
+  .timeline button.current{outline:2px solid #0f766e;font-weight:700}
+  .timeline button.gap{border-color:#dc2626;color:#b91c1c;background:#fef2f2}
+  .gap-mark{position:absolute;top:-.55em;right:-.45em;font-style:normal;font-size:.62em;line-height:1;padding:.12em .25em;border-radius:8px;background:#dc2626;color:#fff}
+  #telemetry{font-size:.86rem;color:#334155;font-variant-numeric:tabular-nums}
+  a{color:#1f5fbf}
+</style>
+</head>
+<body>
+<h1>冲线终点证据慢放 · 正面/侧面 16 个比赛时点（6–21，6 时点/秒）</h1>
+<p>顺放、倒放、暂停、逐帧均从<b>实际已显示的帧</b>继续；侧面时点 9、10 素材缺失，在所属时刻显示空缺，不以邻帧冒充。本页是复核席慢放引擎的独立静态入口（与首页 <code>#slowmo</code> 同一套语义）。</p>
+<div class="bar" role="group" aria-label="慢放控制">
+  <button id="start" class="primary" type="button">▶ 顺放 6–21</button>
+  <button id="reverse" type="button">◀ 倒放</button>
+  <button id="pause" type="button">❚❚ 暂停</button>
+  <button id="step" type="button">逐帧核对 ▸</button>
+  <button id="step-back" type="button">◂ 上一时点</button>
+  <a href="../">返回复核席</a>
+</div>
+<p id="label" role="status" aria-live="polite">清单加载中…</p>
+<div class="views">
+  <figure id="fig-front" data-camera="front" data-state="loading">
+    <canvas id="canvas-front" width="320" height="180"></canvas>
+    <figcaption><strong>正面 front（红标）</strong> <span id="cap-front">准备画面…</span></figcaption>
+  </figure>
+  <figure id="fig-side" data-camera="side" data-state="loading">
+    <canvas id="canvas-side" width="320" height="180"></canvas>
+    <figcaption><strong>侧面 side（蓝标）</strong> <span id="cap-side">准备画面…</span></figcaption>
+  </figure>
+</div>
+<div class="timeline" id="timeline" role="group" aria-label="16 个比赛时点"></div>
+<p id="telemetry">已解码备用画面：0/6（含当前显示）· 峰值 0 · 累计解码 0</p>
+<script src="motion.js" defer></script>
+</body>
+</html>

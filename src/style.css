@@ -67,3 +67,139 @@ nav {
   flex-wrap: wrap;
   align-items: center;
 }
+
+/* ---- 终点证据慢放席 ---- */
+.slow-anchor {
+  margin: 0.2rem;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid #1f5fbf;
+  border-radius: 4px;
+  color: #1f5fbf;
+  text-decoration: none;
+  font-weight: 600;
+}
+.slow-anchor:hover {
+  background: #e8f0fe;
+}
+.slowmo {
+  margin-top: 1.4rem;
+  padding: 1rem 1.1rem;
+  border: 2px solid #0f766e;
+  border-radius: 8px;
+  background: #fff;
+}
+.slowmo h2 {
+  margin: 0 0 0.3rem;
+  font-size: 1.25rem;
+  color: #0f3d3a;
+}
+.slowmo-intro {
+  margin: 0 0 0.6rem;
+  color: #334155;
+  max-width: 920px;
+}
+.slowmo-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: center;
+  margin: 0.4rem 0 0.2rem;
+}
+.slowmo-controls button {
+  font-size: 1rem;
+  min-width: 5.6em;
+}
+.slowmo-controls .primary {
+  background: #0f766e;
+  border-color: #0f766e;
+  color: #fff;
+  font-weight: 700;
+}
+.slowmo-controls .primary:hover:not(:disabled) {
+  background: #115e59;
+}
+.slow-label {
+  display: block;
+  margin: 0.5rem 0;
+  padding: 0.45rem 0.7rem;
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 4px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.slow-panels {
+  margin: 0.4rem 0;
+}
+.slow-figure {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 0.4rem;
+  background: #f8fafc;
+  min-width: 340px;
+}
+.slow-figure canvas {
+  width: 320px;
+  height: 180px;
+  border: 1px solid #94a3b8;
+  border-radius: 2px;
+}
+.slow-figure[data-state='missing'] {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.15);
+}
+.slow-figure figcaption {
+  font-size: 0.86rem;
+  color: #1e293b;
+}
+.slow-source {
+  display: block;
+  color: #64748b;
+  font-size: 0.78rem;
+  word-break: break-all;
+}
+.slow-timeline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 0.7rem 0 0.3rem;
+}
+.slow-point {
+  position: relative;
+  min-width: 2.6em;
+  padding: 0.3rem 0.4rem;
+  font-variant-numeric: tabular-nums;
+}
+.slow-point.gap {
+  border-color: #dc2626;
+  color: #b91c1c;
+  background: #fef2f2;
+}
+.slow-point .gap-mark {
+  position: absolute;
+  top: -0.55em;
+  right: -0.45em;
+  font-style: normal;
+  font-size: 0.62em;
+  line-height: 1;
+  padding: 0.12em 0.25em;
+  border-radius: 8px;
+  background: #dc2626;
+  color: #fff;
+}
+.slow-telemetry {
+  margin: 0.5rem 0 0.2rem;
+  font-size: 0.86rem;
+  color: #334155;
+  font-variant-numeric: tabular-nums;
+}
+.slow-note {
+  margin: 0.2rem 0 0;
+  font-size: 0.8rem;
+  color: #64748b;
+}
+.slow-note code {
+  background: #eef2f7;
+  padding: 0.05em 0.35em;
+  border-radius: 3px;
+}
